@@ -1,0 +1,24 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\evant\WISP\Pyro_Channel\LTSpice_Pyro.net
+Start Time: Fri Dec 11 20:05:19 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n003 is floating.
+WARNING: Node n009 is floating.
+
+Instance "u2:M2": Length shorter than recommended for a level 3 MOSFET.
+Instance "u1:M2": Length shorter than recommended for a level 3 MOSFET.
+Instance "u3:M2": Length shorter than recommended for a level 3 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.291 seconds.
+Total iterations: 3757
+
+Files loaded:
+C:\Users\evant\WISP\Pyro_Channel\LTSpice_Pyro.net
+C:\Users\evant\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\evant\Documents\LTspice\A03400.sub
+C:\Users\evant\Documents\LTspice\AO3401A.sub
+
