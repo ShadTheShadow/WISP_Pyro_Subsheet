@@ -1,0 +1,408 @@
+
+**** 12/13/26 00:16:21 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TEST"  [ C:\Users\evant\WISP\Pyro_Channel\Pyro_IC_sim\Pyro_IC_sim-PSpiceFiles\SCHEMATIC1\TEST.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "TEST.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 1000ns 0 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source PYRO_IC_SIM
+X_U1         N00472 +3V3 N00454 N00446 0 0 0 VIN VIN VIN OUT OUT OUT 0 0
++  TPS27S100B_TRANS
+R_R1         0 N00446  820 TC=0,0 
+R_R2         0 N00454  100K TC=0,0 
+R_R3         N00454 +3V3  10K TC=0,0 
+R_R4         N00472 0  100K TC=0,0 
+R_R5         0 N00472  10K TC=0,0 
+R_R6         VIN OUT  10K TC=0,0 
+V_V1         +3V3 0 3.3Vdc
+V_V2         VIN 0 8Vdc
+R_R9         OUT 0  7.2 TC=0,0 
+Q_Q1         N02732 N02838 VIN QbreakP 
+D_D2         N02732 N027241 Dbreak 
+R_R10         0 N027241  1k TC=0,0 
+R_R11         N02838 OUT  22K TC=0,0 
+R_R12         VIN N02838  10K TC=0,0 
+
+**** RESUMING TEST.cir ****
+.END
+
+**** 12/13/26 00:16:21 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TEST"  [ C:\Users\evant\WISP\Pyro_Channel\Pyro_IC_sim\Pyro_IC_sim-PSpiceFiles\SCHEMATIC1\TEST.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U2_U22.DD 
+          IS    1.000000E-15 
+           N     .01         
+          TT   10.000000E-12 
+
+
+               X_U1.X_U2_U21.DD 
+          IS    1.000000E-15 
+           N     .01         
+          TT   10.000000E-12 
+
+
+               X_U1.X_U2_U20.DD 
+          IS    1.000000E-15 
+           N     .01         
+          TT   10.000000E-12 
+
+
+               X_U1.X_U2_U25.DD 
+          IS    1.000000E-15 
+           N     .01         
+          TT   10.000000E-12 
+
+
+               X_U1.X_U3_U20.DD 
+          IS    1.000000E-15 
+           N     .01         
+          TT   10.000000E-12 
+
+
+               X_U1.X_U3_U21.DD 
+          IS    1.000000E-15 
+           N     .01         
+          TT   10.000000E-12 
+
+
+**** 12/13/26 00:16:21 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TEST"  [ C:\Users\evant\WISP\Pyro_Channel\Pyro_IC_sim\Pyro_IC_sim-PSpiceFiles\SCHEMATIC1\TEST.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               QbreakP         
+               PNP             
+       LEVEL    1            
+          IS  100.000000E-18 
+          BF  100            
+          NF    1            
+          BR    1            
+          NR    1            
+         ISS    0            
+          RE    0            
+          RC    0            
+         CJE    0            
+         VJE     .75         
+         CJC    0            
+         VJC     .75         
+         MJC     .33         
+        XCJC    1            
+         CJS    0            
+         VJS     .75         
+          KF    0            
+          AF    1            
+          CN    2.2          
+           D     .52         
+
+
+**** 12/13/26 00:16:21 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TEST"  [ C:\Users\evant\WISP\Pyro_Channel\Pyro_IC_sim\Pyro_IC_sim-PSpiceFiles\SCHEMATIC1\TEST.sim ] 
+
+
+ ****     MOSFET MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               NMOS01          
+               NMOS            
+       LEVEL    1            
+           L  100.000000E-06 
+           W  100.000000E-06 
+         VTO    1.407        
+          KP    4.3108       
+       GAMMA    0            
+         PHI     .6          
+      LAMBDA    1.000000E-03 
+          IS   10.000000E-15 
+          JS    0            
+          PB     .8          
+        PBSW     .8          
+          CJ    0            
+        CJSW    0            
+        CGSO    0            
+        CGDO    0            
+        CGBO    0            
+         TOX    0            
+          XJ    0            
+       UCRIT   10.000000E+03 
+      DIOMOD    1            
+         VFB    0            
+        LETA    0            
+        WETA    0            
+          U0    0            
+        TEMP    0            
+         VDD    5            
+       XPART    0            
+
+
+**** 12/13/26 00:16:21 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TEST"  [ C:\Users\evant\WISP\Pyro_Channel\Pyro_IC_sim\Pyro_IC_sim-PSpiceFiles\SCHEMATIC1\TEST.sim ] 
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U2_S3._U2_S3             X_U1.X_U3_U9.S1 
+         RON  200                               1            
+        ROFF  100.000000E+06                    1.000000E+09 
+         VON     .8                              .75         
+        VOFF     .2                              .25         
+
+
+               X_U1.X_U3_U11.S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U3_U10.S1                X_U1.X_U3_U6.S1 
+         RON    1                               1            
+        ROFF    1.000000E+09                    1.000000E+09 
+         VON     .75                             .75         
+        VOFF     .25                             .25         
+
+
+**** 12/13/26 00:16:21 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TEST"  [ C:\Users\evant\WISP\Pyro_Channel\Pyro_IC_sim\Pyro_IC_sim-PSpiceFiles\SCHEMATIC1\TEST.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  OUT)     .0081  (  VIN)    8.0000  ( +3V3)    3.3000  (N00446) 4.103E-09     
+
+(N00454)    2.9997 (N00472)    0.0000 (N02732)    7.9016 (N02838)    7.1736     
+
+(N027241)    7.1948                   (X_U1.CS) 9.756E-15                       
+
+(X_U1.VS)    8.0000                   (X_U1.OUT)     .0081                      
+
+(X_U1.SWEN)    0.0000                 (X_U1.EN_OK)    0.0000                    
+
+(X_U1.CL_INT) 1.234E-09               (X_U1.DEN_OK)    1.0000                   
+
+(X_U1.ISENSE) 7.284E-12               (X_U1.U3_GATE)     .0081                  
+
+(X_U1.U3_VIN5)    5.0000              (X_U1.U2_OL_ON)    0.0000                 
+
+(X_U1.U2_VCS_H)    4.7550             (X_U1.U1_N00176)    3.5000                
+
+(X_U1.U1_N00562)    2.0000            (X_U1.U1_N19306)    2.0000                
+
+(X_U1.U1_N19364)    1.0000            (X_U1.U1_N19376)    1.0000                
+
+(X_U1.U1_N27109)     .5500            (X_U1.U1_N29057)     .7000                
+
+(X_U1.U2_IOL_ON)     .0060            (X_U1.U2_N02819) 14.57E-15                
+
+(X_U1.U2_N03416)    5.0000            (X_U1.U2_N22535)    1.0000                
+
+(X_U1.U2_N33297)    0.0000            (X_U1.U2_N34787)    0.0000                
+
+(X_U1.U2_N41149) 63.10E-30            (X_U1.U2_N48711)    1.0000                
+
+(X_U1.U2_N51589)    0.0000            (X_U1.U2_N61775)    0.0000                
+
+(X_U1.U2_N70681)    0.0000            (X_U1.U2_N76153)    1.0000                
+
+(X_U1.U2_N77131)    1.0000            (X_U1.U2_N78183)    0.0000                
+
+(X_U1.U2_N82595) 3.642E-15            (X_U1.U2_OL_OFF)    0.0000                
+
+(X_U1.U2_VCL_TH)    1.2330            (X_U1.X_U1_U1.1)    1.0000                
+
+(X_U1.X_U1_U2.1)    0.0000            (X_U1.X_U1_U4.1)    1.0000                
+
+(X_U1.U1_N192183)     .7000           (X_U1.U1_UVLO_OK)    1.0000               
+
+(X_U1.U2_N161570)-25.12E-30           (X_U1.U2_PULL_UP)    0.0000               
+
+(X_U1.U2_VCL_INT)    1.2330           (X_U1.U2_VOL_OFF)    1.8500               
+
+(X_U1.X_U3_U6.CH)    0.0000           (X_U1.X_U3_U9.CH)    1.0000               
+
+(X_U1.U3_FASTTRIP)    0.0000          (X_U1.X_U3_U10.CH)    1.0000              
+
+(X_U1.X_U3_U11.CH)    0.0000          (X_U1.U2_CS_SETTLE)    0.0000             
+
+(X_U1.U2_N16743343)    0.0000         (X_U1.U2_N16751659)    0.0000             
+
+(X_U1.U2_N16768862)    0.0000         (X_U1.U2_N16812891)    0.0000             
+
+(X_U1.U2_N16832205)    0.0000         (X_U1.U2_N16860785)    0.0000             
+
+(X_U1.U2_N16882958)    7.9919         (X_U1.U2_N16908723)    0.0000             
+
+(X_U1.U2_OL_OFF_PU)    0.0000         (X_U1.U2_PULL_DOWN)    1.0000             
+
+(X_U1.U3_ILIM_GAIN) 34.62E-06         (X_U1.U3_N16977132)    1.0000             
+
+(X_U1.U3_N16977135) 4.103E-09         (X_U1.U3_N16977246)    1.0000             
+
+(X_U1.U3_N16977610)    0.0000         (X_U1.U3_N16977707)    1.2330             
+
+(X_U1.U3_N16977838)    0.0000         (X_U1.U3_N16977965)    0.0000             
+
+(X_U1.U3_N17036072)  -51.0000         (X_U1.U3_N17060988)    0.0000             
+
+(X_U1.U3_N17061596)    0.0000         (X_U1.U3_N17066038)    0.0000             
+
+(X_U1.U3_N17066047)    0.0000         (X_U1.U3_N17066991)    0.0000             
+
+(X_U1.U3_N17177030)    8.0000         (X_U1.U3_N17181308)   12.5000             
+
+(X_U1.U3_N17186748)    8.0000         (X_U1.X_U1_U1.INM1)   -4.5000             
+
+(X_U1.X_U1_U1.INP1)    0.0000         (X_U1.X_U1_U1.INP2)     .5500             
+
+(X_U1.X_U1_U2.INM1)    2.0000         (X_U1.X_U1_U2.INP1)    0.0000             
+
+(X_U1.X_U1_U2.INP2)    0.0000         (X_U1.X_U1_U3.YINT)    0.0000             
+
+(X_U1.X_U1_U4.INM1)   -1.3000         (X_U1.X_U1_U4.INP1)    0.0000             
+
+(X_U1.X_U1_U4.INP2)     .7000         (X_U1.X_U2_U3.Yint)    1.0000             
+
+(X_U1.X_U2_U5.Yint)    0.0000         (X_U1.X_U2_U6.Yint)    0.0000             
+
+(X_U1.X_U2_U7.Yint)    0.0000         (X_U1.X_U3_U6.MEAS)    0.0000             
+
+(X_U1.X_U3_U9.MEAS)    1.0000         (X_U1.U3_IFAST_GAIN) 5.827E-09            
+
+(X_U1.X_U2_U11.YINT)    0.0000        (X_U1.X_U2_U12.YINT)    1.0000            
+
+(X_U1.X_U2_U13.YINT)    0.0000        (X_U1.X_U2_U14.YINT)    0.0000            
+
+(X_U1.X_U2_U15.YINT)    0.0000        (X_U1.X_U2_U16.YINT)    1.0000            
+
+(X_U1.X_U2_U17.YINT)    1.0000        (X_U1.X_U2_U18.YINT)    1.0000            
+
+(X_U1.X_U2_U19.YINT)    0.0000        (X_U1.X_U2_U23.YINT)    0.0000            
+
+(X_U1.X_U2_U24.YINT)    0.0000        (X_U1.X_U3_U10.MEAS)    1.0000            
+
+(X_U1.X_U3_U11.MEAS)    0.0000        (X_U1.X_U3_U12.YINT)    1.0000            
+
+(X_U1.X_U3_U15.YINT)    1.0000        (X_U1.X_U3_U6.RESET)    1.0000            
+
+(X_U1.X_U3_U9.RESET)    0.0000        (X_U1.X_U3_U10.RESET)    0.0000           
+
+(X_U1.X_U3_U11.RESET)    1.0000       (X_U1.X_U3_U6.RESET2)    1.0000           
+
+(X_U1.X_U3_U9.RESET2)    0.0000       (X_U1.U2_CL_FAULT_INT)    0.0000          
+
+(X_U1.X_U3_U10.RESET2)    0.0000      (X_U1.X_U3_U11.RESET2)    1.0000          
+
+(X_U1.U2_CURRENT_FAULT)    0.0000     
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -5.203E-05
+    V_V2        -8.320E-03
+    X_U1.V_U1_V3   0.000E+00
+    X_U1.V_U1_V4   0.000E+00
+    X_U1.V_U1_Vuv_hys   0.000E+00
+    X_U1.V_U1_V2   0.000E+00
+    X_U1.V_U1_V5   0.000E+00
+    X_U1.V_U1_V6   0.000E+00
+    X_U1.V_U2_V14   0.000E+00
+    X_U1.V_U2_V5  -1.501E-11
+    X_U1.V_U2_V7   0.000E+00
+    X_U1.V_U2_V9   0.000E+00
+    X_U1.V_U2_V11   0.000E+00
+    X_U1.V_U2_V12  -4.756E-12
+    X_U1.V_U3_V16  -1.249E-11
+    X_U1.V_U3_V20  -9.984E-12
+    X_U1.V_U3_V8   0.000E+00
+    X_U1.V_U3_V14  -5.101E-11
+    X_U1.X_U3_H1.VH_U3_H1   7.284E-12
+
+    TOTAL POWER DISSIPATION   6.67E-02  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 12/13/26 00:16:21 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TEST"  [ C:\Users\evant\WISP\Pyro_Channel\Pyro_IC_sim\Pyro_IC_sim-PSpiceFiles\SCHEMATIC1\TEST.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        1.74
+

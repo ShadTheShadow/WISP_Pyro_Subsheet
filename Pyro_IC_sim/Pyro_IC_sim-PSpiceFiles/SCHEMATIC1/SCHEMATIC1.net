@@ -1,0 +1,17 @@
+* source PYRO_IC_SIM
+X_U1         N00472 +3V3 N00454 N00446 0 0 0 VIN VIN VIN OUT OUT OUT 0 0
++  TPS27S100B_TRANS
+R_R1         0 N00446  820 TC=0,0 
+R_R2         0 N00454  100K TC=0,0 
+R_R3         N00454 +3V3  10K TC=0,0 
+R_R4         N00472 0  100K TC=0,0 
+R_R5         0 N00472  10K TC=0,0 
+R_R6         VIN OUT  10K TC=0,0 
+V_V1         +3V3 0 3.3Vdc
+V_V2         VIN 0 8Vdc
+R_R9         OUT 0  7.2 TC=0,0 
+Q_Q1         N02732 N02838 VIN QbreakP 
+D_D2         N02732 N027241 Dbreak 
+R_R10         0 N027241  1k TC=0,0 
+R_R11         N02838 OUT  22K TC=0,0 
+R_R12         VIN N02838  10K TC=0,0 

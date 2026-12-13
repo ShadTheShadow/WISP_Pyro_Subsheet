@@ -1,0 +1,65 @@
+
+**** 12/12/26 23:38:58 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TEST"  [ C:\Users\evant\WISP\Pyro_Channel\Pyro_IC_sim\Pyro_IC_sim-PSpiceFiles\SCHEMATIC1\TEST.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "TEST.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 1000ns 0 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source PYRO_IC_SIM
+X_U1         N00472 +3V3 N00454 N00446 0 0 0 VIN VIN VIN N00505 N00505 N00505 0
++  0 TPS27S100B_TRANS
+R_R1         0 N00446  820 TC=0,0 
+R_R2         0 N00454  1k TC=0,0 
+R_R3         N00454 N00468  10K TC=0,0 
+R_R4         N00472 0  100K TC=0,0 
+R_R5         0 N00472  10K TC=0,0 
+R_R6         VIN N00505  10K TC=0,0 
+V_V1         +3V3 0 3.3Vdc
+V_V2         VIN 0 8Vdc
+R_R7         0 VIN  7.2 TC=0,0 
+
+**** RESUMING TEST.cir ****
+.END
+
+WARNING(ORPSIM-15246): Library index file nom_pspti.ind does not have the correct format
+
+INFO(ORPSIM-15422): Making new index file nom_pspti.ind for library file nom_pspti.lib.
+
+Index has 114938 entries from 5258 file(s).
+
+
+INFO(ORPSIM-15423): Unable to find index file nom.ind for library file nom.lib.
+
+INFO(ORPSIM-15422): Making new index file nom.ind for library file nom.lib.
+
+Index has 1955 entries from 6 file(s).
+
+ERROR(ORPSIM-15141): Less than 2 connections at node N00468.
+
