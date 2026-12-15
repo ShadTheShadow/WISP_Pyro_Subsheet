@@ -1,0 +1,7 @@
+STATUS: PSpice Model Import Wizard for "Capture" (23.1.0.d001)
+STATUS:  
+   INFO: OLB driven flow
+   INFO: Input File: C:\USERS\EVANT\WISP\PYRO_CHANNEL\PYRO_IC_SIM\PYRO_IC_SIM00.olb
+   INFO: Symbol Name: QbreakP_0
+  ERROR: Symbol "QbreakP_0" not found in symbol library "C:\USERS\EVANT\WISP\PYRO_CHANNEL\PYRO_IC_SIM\PYRO_IC_SIM00.olb".
+STATUS: 1 Error messages, 0 Warning messages
